@@ -43,12 +43,12 @@ This directory contains a small example workflow that mirrors how scientific cod
 - `poisson_solver.py`: the main numerical code. This file builds the problem, assembles the matrix, solves it, and returns the result.
 - `poisson_demo.py`: a small script that runs the solver and visualizes the results.
 
-Please put your answers to the assignment below in `answers.md`. Be sure to commit and push all changes to the files in this directory.
-
 ## Assignment
 
 For this homework, you'll need a Linux command line with your `hpc-python` environment loaded.
 **I strongly recommend using the OnDemand Interactive Desktop App**. The instructions for step 3 will open a new web browser window; this doesn't play well with the JupyterLab app. For VSCode users, your milleage may vary depending on your setup.
+
+Please put your answers to the assignment below in `answers.md`. Be sure to commit and push all changes to the files in this directory.
 
 1. Using what we learned in class, how long does it take to solve the Poisson equation? Write your answer in `answers.md` and also submit your modified code so I can see *how* you timed it.
 2. In a Jupyter Notebook we can use the `%prun` magic command, but for a script we use the `cProfile` module. Thankfully, we don't have to modify our code; we can just load the module along with whatever file we want to profile! This looks like `python -m cProfile <filename>`. Use `cProfile` to profile the Python file you feel is appropriate.
